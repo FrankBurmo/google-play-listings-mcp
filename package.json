@@ -29,14 +29,14 @@
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.32.2",
-    "google-auth-library": "^11.3.4",
+    "google-auth-library": "^11.4.0",
     "googleapis": "^191.0.0",
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@types/node": "^26.6.11",
-    "oxfmt": "^0.82.0",
-    "oxlint": "^1.97.0",
+    "@types/node": "^26.6.12",
+    "oxfmt": "^0.83.0",
+    "oxlint": "^1.98.0",
     "typescript": "^7.0.2",
     "vitest": "^5.1.2"
   },
